@@ -1,0 +1,8 @@
+# Optional reproducibility snapshot for Python 3.12
+numpy==2.3.5
+qiskit==2.6.3
+scipy==1.17.0
+rustworkx==0.18.1
+stevedore==5.10.0
+dill==0.4.1
+typing_extensions==4.16.0
